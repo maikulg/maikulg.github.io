@@ -12,3 +12,9 @@ h1 {
   font-size: 2.2rem;
   margin-bottom: 0.2em;
 }
+
+nav { margin-bottom: 40px; }
+nav a { margin-right: 20px; }
+a { color: #1a5fb4; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h2 { margin-top: 40px; font-size: 1.3rem; }
